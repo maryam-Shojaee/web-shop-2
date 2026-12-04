@@ -13,3 +13,5 @@ class Product:
   self.price = price
 
 # print("hello world")
+def total(prices):
+    return sum(prices)
