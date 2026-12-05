@@ -19,3 +19,4 @@ def total(prices):
 
 def count_products(products):
     return len(products) 
+percent = max(min(percent, 100), 0)
