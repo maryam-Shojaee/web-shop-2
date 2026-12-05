@@ -15,3 +15,7 @@ class Product:
 # print("hello world")
 def total(prices):
     return sum(prices)
+
+
+def count_products(products):
+    return len(products) 
